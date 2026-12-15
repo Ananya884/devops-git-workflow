@@ -1,0 +1,15 @@
+# Dependencies and build output
+node_modules/
+.terraform/
+*.tfstate
+*.tfstate.*
+tfplan
+
+# Secrets and environment files
+.env
+*.pem
+
+# Editor and system files
+.vscode/
+.idea/
+Thumbs.db
